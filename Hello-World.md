@@ -1,9 +1,12 @@
 Welcome to the begin wiki!
 
 # First Heading
-
-/home/ryanp/Pictures/all-the-things.png
+Text
 
 # Second Heading
 
+More Text
+
 # Third Heading
+
+Even more text
